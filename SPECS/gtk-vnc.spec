@@ -9,7 +9,7 @@
 Summary: A GTK widget for VNC clients
 Name: gtk-vnc
 Version: 1.3.0
-Release: 1%{?dist}
+Release: 2%{?dist}
 License: LGPLv2+
 Source: https://download.gnome.org/sources/%{name}/%{verdir}/%{name}-%{version}.tar.xz
 URL: https://gitlab.gnome.org/GNOME/gtk-vnc
@@ -169,6 +169,9 @@ chmod -x examples/*.pl examples/*.js examples/*.py
 %{_datadir}/gir-1.0/GtkVnc-2.0.gir
 
 %changelog
+* Mon Jan 22 2024 Daniel P. Berrangé <berrange@redhat.com> - 1.3.0-2
+- Rebuild to trigger shipping devel package (RHEL-19019)
+
 * Tue Dec  7 2021 Daniel P. Berrangé <berrange@redhat.com> - 1.3.0-1
 - Update to 1.3.0 release
 - Update build dep for valac
