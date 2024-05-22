@@ -32,7 +32,7 @@
 Summary: A GTK2 widget for VNC clients
 Name: gtk-vnc
 Version: 0.9.0
-Release: 2%{?dist}%{?extra_release}
+Release: 3%{?dist}%{?extra_release}
 License: LGPLv2+
 Source: http://ftp.gnome.org/pub/GNOME/sources/%{name}/0.5/%{name}-%{version}.tar.xz
 Patch1: 0001-fix-crash-when-connection-fails-early.patch
@@ -336,6 +336,9 @@ rm -f %{buildroot}%{_libdir}/*.la
 %endif
 
 %changelog
+* Fri Oct 13 2023 Daniel P. Berrangé <berrange@redhat.com> - 0.9.0-3
+- Rebuild to trigger shipping of devel package (RHEL-12352)
+
 * Thu Nov 28 2019 Daniel P. Berrangé <berrange@redhat.com> - 0.9.0-2
 - Fix crash when TLS handshake fails (rhbz #1665837)
 - Ensure auth failure signal is emitted when SASL fails (rhbz #1688275)
